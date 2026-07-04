@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flavor Finder</title>
+  <meta name="description" content="Find your ice cream flavor.">
+  <link rel="stylesheet" href="css\styles.css" type="text/css">
+</head>
+
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+    <a href="#" class="logo"> Flavor Finder </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span class="hamburger"></span>
+    </button>
+    <ul id="nav-manu" class="nav-menu">
+        <li><a href="#flavors">Flavors</a></li>
+        <li><a href="#brands">Brands</a></li>
+    </ul>
+</header>
+
+<main id="main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+        <h1 id="hero-heading"> Let's find your new favorite flavor! </h1>
+            <p>We can also help you find your favorite flavor in different brands.</p>
+            <a href="#flavors" class="btn btn-primary">Find a flavor</a>
+            <a href="#brands" class="btn btn-primary">Find a brand</a>
+    </section>
+    <section id="flavors" class="flavors" aria-labelledby="flavors-heading">
+        <h2 id="flavors-heading">Flavors</h2>
+        <ul class="flavor-grid">
+            
+            <li class="flavor-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMKIJrsLor1AiHsJJ5GN4c--4oZBnB0mTZx1N78CNAAX24OmQMCE7wp8o&s=10" alt="2 scoops of vanilla ice cream in an ice cream cone" loading="lazy">
+                <h3> Vanilla</h3>
+                <p>Creamy french vanilla bean. Perfect for every occasion.</p>
+            </li>
+            <li class="flavor-card">
+                <img src="https://www.cravethegood.com/wp-content/uploads/2021/04/sous-vide-chocolate-ice-cream-15.jpg" alt="2 scoops of chocolate ice cream in an ice cream cone" loading="lazy">
+                <h3> Chocolate</h3>
+                <p>Belgian chocolate with no add-ons.</p>
+            </li>
+
+        </ul>
+    </section>
+
+    <section id="brands" class="brands" aria-labelledby="brands-heading">
+        <h2 id="brands-heading">Brands</h2>
+        <ul class="brand-grid">
+            
+            <li class="brand-card">
+                <img src="https://img.cdn4dd.com/p/fit=cover,width=1200,height=1200,format=auto,quality=90/media/photos/c52464e6-3e48-4267-9379-5fca8479f65e-retina-large.jpg" alt="Beth Maries Logo" loading="lazy">
+                <h3> Beth Maries </h3>
+                <p>Iconic denton brand with house made ice cream and many options!</p>
+            </li>
+            <li class="brand-card">
+                <img src="https://1000logos.net/wp-content/uploads/2023/11/Ben-and-Jerrys-Logo-1990s.png" alt="Ben and Jerrys Logo" loading="lazy">
+                <h3> Ben and Jerrys </h3>
+                <p>Brand with delightful mix of flavors specializing in pints of joy!</p>
+            </li>
+            
+        </ul>
+    </section>
+
+    
+  </main>
+  <footer class="site-footer">
+    <p> project for TWU summer2026 CSCI3703 by EJ</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
